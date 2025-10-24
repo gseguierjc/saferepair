@@ -1,0 +1,5 @@
+name: um-redirect
+defaultUrlRedirect:
+  httpsRedirect: true
+  hostRedirect: reparacionsegura.com
+  redirectResponseCode: MOVED_PERMANENTLY_DEFAULT
