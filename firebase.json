@@ -1,0 +1,91 @@
+{
+  "hosting": {
+    "site": "studio-4239507165-ecd12",
+    "public": "dist",
+    "redirects": [
+      {
+        "source": "/cocina",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/cocina/**",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/lavaseca",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/lavaseca/**",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/secadoras",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/secadoras/**",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/secadoras",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/secadoras/**",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/lavadora",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/lavadora/**",
+        "destination": "/",
+        "type": 301
+      }
+    ],
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(js|css|woff2|png|jpg|jpeg|gif|svg|webp|avif)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public,max-age=31536000,immutable"
+          }
+        ]
+      },
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public,max-age=60,s-maxage=600,stale-while-revalidate=120"
+          }
+        ]
+      }
+    ]
+  }
+}
