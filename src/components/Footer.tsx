@@ -18,19 +18,19 @@ const Footer = () => {
               <div className="flex items-start gap-2">
                 <Phone className="w-5 h-5 flex-shrink-0 mt-0.5" />
                 <div>
-                  <a href="tel:+51991266983" className="hover:text-accent transition-colors">
-                    991 266 983
+                  <a href="tel:991703303" className="hover:text-accent transition-colors">
+                    991 703 303
                   </a>
                   <br />
-                  <a href="tel:+51994024313" className="hover:text-accent transition-colors">
-                    994 024 313
+                  <a href="tel:946801418" className="hover:text-accent transition-colors">
+                    946 801 418
                   </a>
                 </div>
               </div>
               <div className="flex items-start gap-2">
                 <Mail className="w-5 h-5 flex-shrink-0 mt-0.5" />
-                <a href="mailto:Pauloreseguier@gmail.com" className="hover:text-accent transition-colors">
-                  Pauloreseguier@gmail.com
+                <a href="mailto:reparaciones.seguras.2013@gmail.com" className="hover:text-accent transition-colors">
+                  reparaciones.seguras.2013@gmail.com
                 </a>
               </div>
               <div className="flex items-start gap-2">

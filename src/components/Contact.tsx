@@ -32,11 +32,11 @@ const Contact = () => {
             </div>
             <h3 className="font-bold text-lg mb-2 text-foreground">Teléfonos</h3>
             <div className="space-y-2">
-              <a href="tel:+51991266983" className="block text-foreground/70 hover:text-primary transition-colors">
-                991 266 983
+              <a href="tel:991703303" className="block text-foreground/70 hover:text-primary transition-colors">
+                991 703 303
               </a>
-              <a href="tel:+51994024313" className="block text-foreground/70 hover:text-primary transition-colors">
-                994 024 313
+              <a href="tel:946801418" className="block text-foreground/70 hover:text-primary transition-colors">
+                946 801 418
               </a>
             </div>
           </Card>
@@ -48,16 +48,16 @@ const Contact = () => {
             <h3 className="font-bold text-lg mb-2 text-foreground">WhatsApp</h3>
             <div className="space-y-2">
               <button 
-                onClick={() => handleWhatsApp("991266983")}
+                onClick={() => handleWhatsApp("991703303")}
                 className="block text-foreground/70 hover:text-primary transition-colors text-left"
               >
-                991 266 983
+                991 703 303
               </button>
               <button 
-                onClick={() => handleWhatsApp("994024313")}
+                onClick={() => handleWhatsApp("946801418")}
                 className="block text-foreground/70 hover:text-primary transition-colors text-left"
               >
-                994 024 313
+                946 801 418
               </button>
             </div>
           </Card>
@@ -68,10 +68,10 @@ const Contact = () => {
             </div>
             <h3 className="font-bold text-lg mb-2 text-foreground">Email</h3>
             <a 
-              href="mailto:Pauloreseguier@gmail.com" 
+              href="mailto:reparaciones.seguras.2013@gmail.com" 
               className="text-foreground/70 hover:text-primary transition-colors break-all"
             >
-              Pauloreseguier@gmail.com
+              reparaciones.seguras.2013@gmail.com
             </a>
           </Card>
 
