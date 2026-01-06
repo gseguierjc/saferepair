@@ -1,7 +1,7 @@
 import { Phone, MessageCircle, Facebook } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import backgroundImage from "@/assets/fondo.jpg";
-import logo from "@/assets/logo_3.png";
+const logo = "/logo_3.png";
 
 // TikTok Icon Component
 const TikTokIcon = ({ className }: { className?: string }) => (
